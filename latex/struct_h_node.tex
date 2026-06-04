@@ -1,0 +1,54 @@
+\doxysection{HNode Struct Reference}
+\hypertarget{struct_h_node}{}\label{struct_h_node}\index{HNode@{HNode}}
+
+
+Узел цепочки хэш-\/таблицы.  
+
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{struct_h_node_a19820803196abb7770e6a17c860ab1bf}{HNode}} (const std::\+string \&k)
+\begin{DoxyCompactList}\small\item\em Создает узел цепочки. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{struct_h_node_a271345490c4aea18d7e193a67b595c39}\label{struct_h_node_a271345490c4aea18d7e193a67b595c39} 
+std::\+string {\bfseries key}
+\begin{DoxyCompactList}\small\item\em Ключ поиска. \end{DoxyCompactList}\item 
+\Hypertarget{struct_h_node_aa87b718cbaecc6b64a91ac88c2de2fd4}\label{struct_h_node_aa87b718cbaecc6b64a91ac88c2de2fd4} 
+std::\+vector$<$ size\+\_\+t $>$ {\bfseries pos}
+\begin{DoxyCompactList}\small\item\em Индексы записей с данным ключом. \end{DoxyCompactList}\item 
+\Hypertarget{struct_h_node_aa41a26212fc23844b2d13a5095f5eb7b}\label{struct_h_node_aa41a26212fc23844b2d13a5095f5eb7b} 
+\doxymbox{\hyperlink{struct_h_node}{HNode}} \texorpdfstring{$\ast$}{*} {\bfseries next}
+\begin{DoxyCompactList}\small\item\em Следующий узел цепочки. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Узел цепочки хэш-\/таблицы. 
+
+Каждый бакет таблицы содержит связанный список узлов при коллизиях. 
+
+\label{struct_h_node_doc-constructors}
+\Hypertarget{struct_h_node_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{struct_h_node_a19820803196abb7770e6a17c860ab1bf}\index{HNode@{HNode}!HNode@{HNode}}
+\index{HNode@{HNode}!HNode@{HNode}}
+\doxysubsubsection{\texorpdfstring{HNode()}{HNode()}}
+{\footnotesize\ttfamily \label{struct_h_node_a19820803196abb7770e6a17c860ab1bf} 
+HNode::\+\+HNode (\begin{DoxyParamCaption}\item[{const std::\+string \&}]{k}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [explicit]}}
+
+
+
+Создает узел цепочки. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em k} & Ключ узла. \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this struct was generated from the following file:\+\begin{DoxyCompactItemize}
+\item 
+mian — копия.\+cpp\end{DoxyCompactItemize}

@@ -1,0 +1,62 @@
+\doxysection{BSTNode Struct Reference}
+\hypertarget{struct_b_s_t_node}{}\label{struct_b_s_t_node}\index{BSTNode@{BSTNode}}
+
+
+Узел бинарного дерева поиска.  
+
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{struct_b_s_t_node_a2e8eff20f6ca2f4c75196468841e6b09}{BSTNode}} (const std::\+string \&k)
+\begin{DoxyCompactList}\small\item\em Создает узел \doxylink{class_b_s_t}{BST}. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{struct_b_s_t_node_aa1a3ac4e10e0f7e0bca2f774b9a01ed2}\label{struct_b_s_t_node_aa1a3ac4e10e0f7e0bca2f774b9a01ed2} 
+std::\+string {\bfseries key}
+\begin{DoxyCompactList}\small\item\em Ключ поиска. \end{DoxyCompactList}\item 
+\Hypertarget{struct_b_s_t_node_a359d9b52d993e65295ef8580521f8368}\label{struct_b_s_t_node_a359d9b52d993e65295ef8580521f8368} 
+std::\+vector$<$ size\+\_\+t $>$ {\bfseries pos}
+\begin{DoxyCompactList}\small\item\em Индексы записей с данным ключом. \end{DoxyCompactList}\item 
+\Hypertarget{struct_b_s_t_node_ad3749f519572d82177ea184efe84beb2}\label{struct_b_s_t_node_ad3749f519572d82177ea184efe84beb2} 
+\doxymbox{\hyperlink{struct_b_s_t_node}{BSTNode}} \texorpdfstring{$\ast$}{*} {\bfseries left} = nullptr
+\begin{DoxyCompactList}\small\item\em Левый потомок. \end{DoxyCompactList}\item 
+\Hypertarget{struct_b_s_t_node_a864a3c35fef3f0ea7bc9b2fd04c985ed}\label{struct_b_s_t_node_a864a3c35fef3f0ea7bc9b2fd04c985ed} 
+\doxymbox{\hyperlink{struct_b_s_t_node}{BSTNode}} \texorpdfstring{$\ast$}{*} {\bfseries right} = nullptr
+\begin{DoxyCompactList}\small\item\em Правый потомок. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Узел бинарного дерева поиска. 
+
+Каждый узел хранит:\+
+\begin{DoxyItemize}
+\item ключ flight\+Num;
+\item список индексов записей с этим ключом;
+\item ссылки на левое и правое поддерево. 
+\end{DoxyItemize}
+
+\label{struct_b_s_t_node_doc-constructors}
+\Hypertarget{struct_b_s_t_node_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{struct_b_s_t_node_a2e8eff20f6ca2f4c75196468841e6b09}\index{BSTNode@{BSTNode}!BSTNode@{BSTNode}}
+\index{BSTNode@{BSTNode}!BSTNode@{BSTNode}}
+\doxysubsubsection{\texorpdfstring{BSTNode()}{BSTNode()}}
+{\footnotesize\ttfamily \label{struct_b_s_t_node_a2e8eff20f6ca2f4c75196468841e6b09} 
+BSTNode::\+\+BSTNode (\begin{DoxyParamCaption}\item[{const std::\+string \&}]{k}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [explicit]}}
+
+
+
+Создает узел \doxylink{class_b_s_t}{BST}. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em k} & Значение ключа. \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this struct was generated from the following file:\+\begin{DoxyCompactItemize}
+\item 
+mian — копия.\+cpp\end{DoxyCompactItemize}

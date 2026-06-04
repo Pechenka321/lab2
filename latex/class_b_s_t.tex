@@ -1,0 +1,105 @@
+\doxysection{BST Class Reference}
+\hypertarget{class_b_s_t}{}\label{class_b_s_t}\index{BST@{BST}}
+
+
+Бинарное дерево поиска для индексации записей по flight\+Num.  
+
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_b_s_t_addf051c5682fff79ddce7075dd896246}\label{class_b_s_t_addf051c5682fff79ddce7075dd896246} 
+{\bfseries BST} ()=default
+\begin{DoxyCompactList}\small\item\em Создает пустое бинарное дерево поиска. \end{DoxyCompactList}\item 
+\Hypertarget{class_b_s_t_aff9c7948fbba37844d2893b920ddc238}\label{class_b_s_t_aff9c7948fbba37844d2893b920ddc238} 
+{\bfseries \texorpdfstring{$\sim$}{\string~}\+BST} ()
+\begin{DoxyCompactList}\small\item\em Уничтожает дерево и освобождает всю динамическую память. \end{DoxyCompactList}\item 
+\Hypertarget{class_b_s_t_a6a731d328ff28a3e46d8a79da6aa3432}\label{class_b_s_t_a6a731d328ff28a3e46d8a79da6aa3432} 
+{\bfseries BST} (const \doxymbox{\hyperlink{class_b_s_t}{BST}} \&)=delete
+\item 
+\Hypertarget{class_b_s_t_ab6b7dacc6c52c83fdda10d573e570a30}\label{class_b_s_t_ab6b7dacc6c52c83fdda10d573e570a30} 
+\doxymbox{\hyperlink{class_b_s_t}{BST}} \& {\bfseries operator=} (const \doxymbox{\hyperlink{class_b_s_t}{BST}} \&)=delete
+\item 
+void \doxymbox{\hyperlink{class_b_s_t_af647a5ecce7fae21dcbcf0d8cf5adc09}{insert}} (const std::\+string \&key, size\+\_\+t idx)
+\begin{DoxyCompactList}\small\item\em Вставляет ключ и индекс записи в дерево. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_b_s_t_aef8d12e1807ee2cb2a219aaef09ba600}{build}} (const std::\+vector$<$ \doxymbox{\hyperlink{struct_passenger_record}{Passenger\+Record}} $>$ \&data)
+\begin{DoxyCompactList}\small\item\em Строит дерево по набору данных. \end{DoxyCompactList}\item 
+std::\+vector$<$ size\+\_\+t $>$ \doxymbox{\hyperlink{class_b_s_t_a6d2d3f4ac07c065a54b8ebf6d115a078}{search}} (const std::\+string \&key) const
+\begin{DoxyCompactList}\small\item\em Ищет записи по ключу. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Бинарное дерево поиска для индексации записей по flight\+Num. 
+
+Структура поддерживает вставку ключей и поиск по ключу. При повторяющихся значениях flight\+Num все индексы хранятся в одном узле.
+
+\begin{DoxyWarning}{Warning}
+В худшем случае дерево может выродиться в список. Это приводит к ухудшению времени поиска до O(n).
+\end{DoxyWarning}
+\begin{DoxySeeAlso}{See also}
+\doxylink{struct_b_s_t_node}{BSTNode} 
+\end{DoxySeeAlso}
+
+
+\label{class_b_s_t_doc-func-members}
+\Hypertarget{class_b_s_t_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_b_s_t_aef8d12e1807ee2cb2a219aaef09ba600}\index{BST@{BST}!build@{build}}
+\index{build@{build}!BST@{BST}}
+\doxysubsubsection{\texorpdfstring{build()}{build()}}
+{\footnotesize\ttfamily \label{class_b_s_t_aef8d12e1807ee2cb2a219aaef09ba600} 
+void BST::\+build (\begin{DoxyParamCaption}\item[{const std::\+vector$<$ \doxymbox{\hyperlink{struct_passenger_record}{Passenger\+Record}} $>$ \&}]{data}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Строит дерево по набору данных. 
+
+Перед построением старое дерево полностью уничтожается.
+
+
+\begin{DoxyParams}{Parameters}
+{\em data} & Набор записей для индексации. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_b_s_t_af647a5ecce7fae21dcbcf0d8cf5adc09}\index{BST@{BST}!insert@{insert}}
+\index{insert@{insert}!BST@{BST}}
+\doxysubsubsection{\texorpdfstring{insert()}{insert()}}
+{\footnotesize\ttfamily \label{class_b_s_t_af647a5ecce7fae21dcbcf0d8cf5adc09} 
+void BST::\+insert (\begin{DoxyParamCaption}\item[{const std::\+string \&}]{key}{, }\item[{size\+\_\+t}]{idx}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Вставляет ключ и индекс записи в дерево. 
+
+Если ключ уже существует, индекс добавляется в список pos соответствующего узла. Иначе создается новый узел в подходящей позиции дерева.
+
+
+\begin{DoxyParams}{Parameters}
+{\em key} & Ключ поиска. \\
+\hline
+{\em idx} & Индекс записи в исходном массиве. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_b_s_t_a6d2d3f4ac07c065a54b8ebf6d115a078}\index{BST@{BST}!search@{search}}
+\index{search@{search}!BST@{BST}}
+\doxysubsubsection{\texorpdfstring{search()}{search()}}
+{\footnotesize\ttfamily \label{class_b_s_t_a6d2d3f4ac07c065a54b8ebf6d115a078} 
+std::\+vector$<$ size\+\_\+t $>$ BST::\+search (\begin{DoxyParamCaption}\item[{const std::\+string \&}]{key}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Ищет записи по ключу. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em key} & Искомый номер рейса. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Список индексов найденных записей.
+\end{DoxyReturn}
+@complexity Средняя сложность O(log n), худшая — O(n). 
+
+The documentation for this class was generated from the following file:\+\begin{DoxyCompactItemize}
+\item 
+mian — копия.\+cpp\end{DoxyCompactItemize}

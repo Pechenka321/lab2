@@ -1,0 +1,117 @@
+\doxysection{RBTree Class Reference}
+\hypertarget{class_r_b_tree}{}\label{class_r_b_tree}\index{RBTree@{RBTree}}
+
+
+Красно-\/черное дерево поиска для быстрого индексирования.  
+
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{class_r_b_tree_a19921f34f32f777bb3c4b85d4ff1d9de}{RBTree}} ()
+\begin{DoxyCompactList}\small\item\em Создает пустое красно-\/черное дерево. \end{DoxyCompactList}\item 
+\Hypertarget{class_r_b_tree_abab51e54e07c1adf0ca0c9a5d466427b}\label{class_r_b_tree_abab51e54e07c1adf0ca0c9a5d466427b} 
+{\bfseries \texorpdfstring{$\sim$}{\string~}\+RBTree} ()
+\begin{DoxyCompactList}\small\item\em Уничтожает дерево и освобождает память. \end{DoxyCompactList}\item 
+\Hypertarget{class_r_b_tree_a18a948c1a57e2804e6374b796947eb83}\label{class_r_b_tree_a18a948c1a57e2804e6374b796947eb83} 
+{\bfseries RBTree} (const \doxymbox{\hyperlink{class_r_b_tree}{RBTree}} \&)=delete
+\item 
+\Hypertarget{class_r_b_tree_a59094033157539ebe5a230afccb4110b}\label{class_r_b_tree_a59094033157539ebe5a230afccb4110b} 
+\doxymbox{\hyperlink{class_r_b_tree}{RBTree}} \& {\bfseries operator=} (const \doxymbox{\hyperlink{class_r_b_tree}{RBTree}} \&)=delete
+\item 
+void \doxymbox{\hyperlink{class_r_b_tree_a819f0c8188116fb807223c5d1fed7cc3}{insert}} (const std::\+string \&key, size\+\_\+t idx)
+\begin{DoxyCompactList}\small\item\em Вставляет ключ в дерево. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_r_b_tree_a54ee1c2d68dbe9654657f44ceb3c3240}{build}} (const std::\+vector$<$ \doxymbox{\hyperlink{struct_passenger_record}{Passenger\+Record}} $>$ \&data)
+\begin{DoxyCompactList}\small\item\em Строит дерево по набору данных. \end{DoxyCompactList}\item 
+std::\+vector$<$ size\+\_\+t $>$ \doxymbox{\hyperlink{class_r_b_tree_af29425594342d2c524f48c8bdb397f84}{search}} (const std::\+string \&key) const
+\begin{DoxyCompactList}\small\item\em Ищет записи по ключу. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Красно-\/черное дерево поиска для быстрого индексирования. 
+
+Самобалансирующееся дерево, гарантирующее логарифмическую высоту. Поддерживает вставку ключей и поиск по ключу.
+
+\begin{DoxyWarning}{Warning}
+Реализация использует ручное управление памятью. Необходимо корректно вызывать \doxylink{class_r_b_tree_a54ee1c2d68dbe9654657f44ceb3c3240}{build()} и разрушение объекта.
+\end{DoxyWarning}
+\begin{DoxySeeAlso}{See also}
+\doxylink{struct_r_b_node}{RBNode} 
+\end{DoxySeeAlso}
+
+
+\label{class_r_b_tree_doc-constructors}
+\Hypertarget{class_r_b_tree_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_r_b_tree_a19921f34f32f777bb3c4b85d4ff1d9de}\index{RBTree@{RBTree}!RBTree@{RBTree}}
+\index{RBTree@{RBTree}!RBTree@{RBTree}}
+\doxysubsubsection{\texorpdfstring{RBTree()}{RBTree()}}
+{\footnotesize\ttfamily \label{class_r_b_tree_a19921f34f32f777bb3c4b85d4ff1d9de} 
+RBTree::\+\+RBTree (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Создает пустое красно-\/черное дерево. 
+
+Используется sentinel nil-\/узел, который упрощает проверку границ и делает реализацию ближе к классическому алгоритму. 
+
+\label{class_r_b_tree_doc-func-members}
+\Hypertarget{class_r_b_tree_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_r_b_tree_a54ee1c2d68dbe9654657f44ceb3c3240}\index{RBTree@{RBTree}!build@{build}}
+\index{build@{build}!RBTree@{RBTree}}
+\doxysubsubsection{\texorpdfstring{build()}{build()}}
+{\footnotesize\ttfamily \label{class_r_b_tree_a54ee1c2d68dbe9654657f44ceb3c3240} 
+void RBTree::\+build (\begin{DoxyParamCaption}\item[{const std::\+vector$<$ \doxymbox{\hyperlink{struct_passenger_record}{Passenger\+Record}} $>$ \&}]{data}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Строит дерево по набору данных. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em data} & Набор записей для индексации. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_r_b_tree_a819f0c8188116fb807223c5d1fed7cc3}\index{RBTree@{RBTree}!insert@{insert}}
+\index{insert@{insert}!RBTree@{RBTree}}
+\doxysubsubsection{\texorpdfstring{insert()}{insert()}}
+{\footnotesize\ttfamily \label{class_r_b_tree_a819f0c8188116fb807223c5d1fed7cc3} 
+void RBTree::\+insert (\begin{DoxyParamCaption}\item[{const std::\+string \&}]{key}{, }\item[{size\+\_\+t}]{idx}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Вставляет ключ в дерево. 
+
+Если ключ уже существует, индекс добавляется в существующий узел. Иначе создается новый красный узел с последующей балансировкой дерева.
+
+
+\begin{DoxyParams}{Parameters}
+{\em key} & Ключ поиска. \\
+\hline
+{\em idx} & Индекс записи. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_r_b_tree_af29425594342d2c524f48c8bdb397f84}\index{RBTree@{RBTree}!search@{search}}
+\index{search@{search}!RBTree@{RBTree}}
+\doxysubsubsection{\texorpdfstring{search()}{search()}}
+{\footnotesize\ttfamily \label{class_r_b_tree_af29425594342d2c524f48c8bdb397f84} 
+std::\+vector$<$ size\+\_\+t $>$ RBTree::\+search (\begin{DoxyParamCaption}\item[{const std::\+string \&}]{key}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Ищет записи по ключу. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em key} & Искомый номер рейса. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Список индексов найденных записей.
+\end{DoxyReturn}
+@complexity O(log n). 
+
+The documentation for this class was generated from the following file:\+\begin{DoxyCompactItemize}
+\item 
+mian — копия.\+cpp\end{DoxyCompactItemize}

@@ -1,0 +1,67 @@
+\doxysection{RBNode Struct Reference}
+\hypertarget{struct_r_b_node}{}\label{struct_r_b_node}\index{RBNode@{RBNode}}
+
+
+Узел красно-\/черного дерева.  
+
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{struct_r_b_node_ae703a6eca0ca06947dddd73b8b04a899}{RBNode}} (const std::\+string \&k, RBColor c, \doxymbox{\hyperlink{struct_r_b_node}{RBNode}} \texorpdfstring{$\ast$}{*}nil)
+\begin{DoxyCompactList}\small\item\em Создает узел красно-\/черного дерева. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{struct_r_b_node_af017529faedece4e653a551db7be374b}\label{struct_r_b_node_af017529faedece4e653a551db7be374b} 
+std::\+string {\bfseries key}
+\begin{DoxyCompactList}\small\item\em Ключ поиска. \end{DoxyCompactList}\item 
+\Hypertarget{struct_r_b_node_a9d379b067882deda9bb11fcd7e8a492e}\label{struct_r_b_node_a9d379b067882deda9bb11fcd7e8a492e} 
+std::\+vector$<$ size\+\_\+t $>$ {\bfseries pos}
+\begin{DoxyCompactList}\small\item\em Индексы записей с данным ключом. \end{DoxyCompactList}\item 
+\Hypertarget{struct_r_b_node_ae4e4e3f311175b4eaee1ac77f7e64c55}\label{struct_r_b_node_ae4e4e3f311175b4eaee1ac77f7e64c55} 
+RBColor {\bfseries color}
+\begin{DoxyCompactList}\small\item\em Цвет узла. \end{DoxyCompactList}\item 
+\Hypertarget{struct_r_b_node_a3345545f8a1678010bca11b5f7153a4a}\label{struct_r_b_node_a3345545f8a1678010bca11b5f7153a4a} 
+\doxymbox{\hyperlink{struct_r_b_node}{RBNode}} \texorpdfstring{$\ast$}{*} {\bfseries left}
+\begin{DoxyCompactList}\small\item\em Левый потомок. \end{DoxyCompactList}\item 
+\Hypertarget{struct_r_b_node_af82826872827c548a5713eb84f264767}\label{struct_r_b_node_af82826872827c548a5713eb84f264767} 
+\doxymbox{\hyperlink{struct_r_b_node}{RBNode}} \texorpdfstring{$\ast$}{*} {\bfseries right}
+\begin{DoxyCompactList}\small\item\em Правый потомок. \end{DoxyCompactList}\item 
+\Hypertarget{struct_r_b_node_a131e0d1a4f73d55e6b5ad282c6846612}\label{struct_r_b_node_a131e0d1a4f73d55e6b5ad282c6846612} 
+\doxymbox{\hyperlink{struct_r_b_node}{RBNode}} \texorpdfstring{$\ast$}{*} {\bfseries parent}
+\begin{DoxyCompactList}\small\item\em Родитель. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Узел красно-\/черного дерева. 
+
+Узел хранит ключ, список индексов, цвет и ссылки на родственников. Sentinel-\/узел nil используется для упрощения логики алгоритма. 
+
+\label{struct_r_b_node_doc-constructors}
+\Hypertarget{struct_r_b_node_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{struct_r_b_node_ae703a6eca0ca06947dddd73b8b04a899}\index{RBNode@{RBNode}!RBNode@{RBNode}}
+\index{RBNode@{RBNode}!RBNode@{RBNode}}
+\doxysubsubsection{\texorpdfstring{RBNode()}{RBNode()}}
+{\footnotesize\ttfamily \label{struct_r_b_node_ae703a6eca0ca06947dddd73b8b04a899} 
+RBNode::\+\+RBNode (\begin{DoxyParamCaption}\item[{const std::\+string \&}]{k}{, }\item[{RBColor}]{c}{, }\item[{\doxymbox{\hyperlink{struct_r_b_node}{RBNode}} \texorpdfstring{$\ast$}{*}}]{nil}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Создает узел красно-\/черного дерева. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em k} & Ключ узла. \\
+\hline
+{\em c} & Цвет узла. \\
+\hline
+{\em nil} & Указатель на sentinel-\/узел. \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this struct was generated from the following file:\+\begin{DoxyCompactItemize}
+\item 
+mian — копия.\+cpp\end{DoxyCompactItemize}

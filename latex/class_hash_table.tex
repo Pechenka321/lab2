@@ -1,0 +1,118 @@
+\doxysection{Hash\+Table Class Reference}
+\hypertarget{class_hash_table}{}\label{class_hash_table}\index{HashTable@{HashTable}}
+
+
+Хэш-\/таблица с разрешением коллизий методом цепочек.  
+
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_hash_table_adc3bf2b214c572819ba957ad314d7db3}\label{class_hash_table_adc3bf2b214c572819ba957ad314d7db3} 
+{\bfseries Hash\+Table} ()
+\begin{DoxyCompactList}\small\item\em Создает пустую хэш-\/таблицу. \end{DoxyCompactList}\item 
+\Hypertarget{class_hash_table_a9ce5569bb945880cacb29aaba6f3e3f9}\label{class_hash_table_a9ce5569bb945880cacb29aaba6f3e3f9} 
+{\bfseries \texorpdfstring{$\sim$}{\string~}\+Hash\+Table} ()
+\begin{DoxyCompactList}\small\item\em Уничтожает таблицу и освобождает память. \end{DoxyCompactList}\item 
+\Hypertarget{class_hash_table_a24ff49482c9d098e54f6b1b04a75f77a}\label{class_hash_table_a24ff49482c9d098e54f6b1b04a75f77a} 
+{\bfseries Hash\+Table} (const \doxymbox{\hyperlink{class_hash_table}{Hash\+Table}} \&)=delete
+\item 
+\Hypertarget{class_hash_table_aa3841f685c4c52e4845293466d1141ef}\label{class_hash_table_aa3841f685c4c52e4845293466d1141ef} 
+\doxymbox{\hyperlink{class_hash_table}{Hash\+Table}} \& {\bfseries operator=} (const \doxymbox{\hyperlink{class_hash_table}{Hash\+Table}} \&)=delete
+\item 
+void \doxymbox{\hyperlink{class_hash_table_a894f2c9003c71c6d21124b8733d44b68}{insert}} (const std::\+string \&key, size\+\_\+t idx)
+\begin{DoxyCompactList}\small\item\em Вставляет ключ и индекс записи. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_hash_table_a06bd202ab9bc54e98f7f4a15c5642fd0}{build}} (const std::\+vector$<$ \doxymbox{\hyperlink{struct_passenger_record}{Passenger\+Record}} $>$ \&data)
+\begin{DoxyCompactList}\small\item\em Строит хэш-\/таблицу по данным. \end{DoxyCompactList}\item 
+std::\+vector$<$ size\+\_\+t $>$ \doxymbox{\hyperlink{class_hash_table_a0c186877533f3ee6437bd787ba52d4b9}{search}} (const std::\+string \&key) const
+\begin{DoxyCompactList}\small\item\em Ищет записи по ключу. \end{DoxyCompactList}\item 
+long long \doxymbox{\hyperlink{class_hash_table_a32d736f30401aa183320fac98aaada62}{collisions}} () const
+\begin{DoxyCompactList}\small\item\em Возвращает число коллизий, накопленных при построении таблицы. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Хэш-\/таблица с разрешением коллизий методом цепочек. 
+
+Таблица использует фиксированное число бакетов. Для ключа flight\+Num вычисляется хэш, после чего элементы с одинаковым хэшем хранятся в цепочке.
+
+\begin{DoxyWarning}{Warning}
+При плохом распределении ключей длина цепочек может заметно расти.
+\end{DoxyWarning}
+\begin{DoxySeeAlso}{See also}
+\doxylink{struct_h_node}{HNode} 
+\end{DoxySeeAlso}
+
+
+\label{class_hash_table_doc-func-members}
+\Hypertarget{class_hash_table_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_hash_table_a06bd202ab9bc54e98f7f4a15c5642fd0}\index{HashTable@{HashTable}!build@{build}}
+\index{build@{build}!HashTable@{HashTable}}
+\doxysubsubsection{\texorpdfstring{build()}{build()}}
+{\footnotesize\ttfamily \label{class_hash_table_a06bd202ab9bc54e98f7f4a15c5642fd0} 
+void Hash\+Table::\+build (\begin{DoxyParamCaption}\item[{const std::\+vector$<$ \doxymbox{\hyperlink{struct_passenger_record}{Passenger\+Record}} $>$ \&}]{data}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Строит хэш-\/таблицу по данным. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em data} & Набор записей. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_hash_table_a32d736f30401aa183320fac98aaada62}\index{HashTable@{HashTable}!collisions@{collisions}}
+\index{collisions@{collisions}!HashTable@{HashTable}}
+\doxysubsubsection{\texorpdfstring{collisions()}{collisions()}}
+{\footnotesize\ttfamily \label{class_hash_table_a32d736f30401aa183320fac98aaada62} 
+long long Hash\+Table::\+collisions (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Возвращает число коллизий, накопленных при построении таблицы. 
+
+\begin{DoxyReturn}{Returns}
+Количество коллизий. 
+\end{DoxyReturn}
+\Hypertarget{class_hash_table_a894f2c9003c71c6d21124b8733d44b68}\index{HashTable@{HashTable}!insert@{insert}}
+\index{insert@{insert}!HashTable@{HashTable}}
+\doxysubsubsection{\texorpdfstring{insert()}{insert()}}
+{\footnotesize\ttfamily \label{class_hash_table_a894f2c9003c71c6d21124b8733d44b68} 
+void Hash\+Table::\+insert (\begin{DoxyParamCaption}\item[{const std::\+string \&}]{key}{, }\item[{size\+\_\+t}]{idx}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Вставляет ключ и индекс записи. 
+
+Если ключ уже существует в цепочке, индекс добавляется в существующий узел. Иначе создается новый узел в начале цепочки.
+
+
+\begin{DoxyParams}{Parameters}
+{\em key} & Ключ поиска. \\
+\hline
+{\em idx} & Индекс записи. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_hash_table_a0c186877533f3ee6437bd787ba52d4b9}\index{HashTable@{HashTable}!search@{search}}
+\index{search@{search}!HashTable@{HashTable}}
+\doxysubsubsection{\texorpdfstring{search()}{search()}}
+{\footnotesize\ttfamily \label{class_hash_table_a0c186877533f3ee6437bd787ba52d4b9} 
+std::\+vector$<$ size\+\_\+t $>$ Hash\+Table::\+search (\begin{DoxyParamCaption}\item[{const std::\+string \&}]{key}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Ищет записи по ключу. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em key} & Искомый ключ. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Индексы найденных записей.
+\end{DoxyReturn}
+@complexity Средняя O(1), худшая O(n). 
+
+The documentation for this class was generated from the following file:\+\begin{DoxyCompactItemize}
+\item 
+mian — копия.\+cpp\end{DoxyCompactItemize}
